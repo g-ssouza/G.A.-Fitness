@@ -1,0 +1,280 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+
+    .vermelho {
+      color: #ff0100;
+    }
+
+    /* Cabeçalho */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      border-bottom: 1px solid #222;
+    }
+
+    header a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* Conteúdo */
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    /* Pesquisa */
+    .pesquisa {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .pesquisa input {
+      flex: 1;
+      min-width: 0;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 20px;
+      font-size: 15px;
+    }
+
+    .pesquisa button {
+      padding: 12px 24px;
+      background-color: #ff0100;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .estatisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: #171717;
+    padding: 22px;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #ff3030;
+    transform: translateY(-4px);
+}
+
+.card-icone {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #999;
+    font-size: 13px;
+}
+
+
+.gerenciamento {
+    background-color: #080808;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+/* PESQUISA */
+
+.barra-pesquisa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.barra-pesquisa input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    background-color: #303030;
+    color: white;
+}
+
+.btn-adicionar {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: #ff3030;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.btn-adicionar a{
+    text-decoration: none;
+    color: #000;
+}
+
+/* GRID DOS CARDS */
+
+.lista-alunos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* CARD INDIVIDUAL */
+
+.card-aluno {
+    background-color: #202020;
+    padding: 17px;
+    border-radius: 12px;
+    border: 1px solid #303030;
+    transition: 0.3s;
+}
+
+.card-aluno:hover {
+    border-color: #ff3030;
+    transform: translateY(-3px);
+}
+
+/* TOPO DO CARD */
+
+.card-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-topo h3 {
+    color: white;
+    font-size: 14px;
+}
+
+/* STATUS */
+
+.status {
+    font-size: 11px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.ativo {
+    background-color: #063c20;
+    color: #00c767;
+}
+
+.inativo {
+    background-color: #481717;
+    color: #ff5555;
+}
+
+/* INFORMAÇÕES */
+
+.card-info {
+    margin-top: 20px;
+}
+
+.card-info span {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.card-info p {
+    color: white;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.card-info small {
+    color: #999;
+    font-size: 11px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    .lista-alunos {
+        grid-template-columns: 1fr;
+    }
+}
+
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 20px;
+      padding: 20px;
+    }
+
+    @media (max-width: 800px) {
+
+    .estatisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 500px) {
+    .estatisticas {
+        gap: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .card h2 {
+        font-size: 23px;
+    }
+
+    .card p {
+        font-size: 11px;
+    }
+
+    .cabecalho {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}

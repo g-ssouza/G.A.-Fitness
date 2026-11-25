@@ -32,7 +32,7 @@ header h1 {
 }
 
 header p {
-    color: #aab4c0;
+    color: #ffffff;
     margin-top: 10px;
 }
 
@@ -101,6 +101,11 @@ textarea {
     border-radius: 10px;
     padding: 20px;
     margin-bottom: 20px;
+    transition: transform 0.4s;
+}
+
+.treino:hover {
+  transform: scale(1.03);
 }
 
 .treino-header {
