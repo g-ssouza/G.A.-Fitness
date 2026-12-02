@@ -1,0 +1,7 @@
+# Vale para todos os robôs
+User-agent: *
+Disallow: /admin/
+Disallow: /rascunhos/
+
+# Onde está o mapa do site
+Sitemap: https://g-ssouza.github.io/html/projeto-concessionaria/sitemap.xml
