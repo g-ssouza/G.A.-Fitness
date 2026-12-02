@@ -14,6 +14,16 @@ body {
   line-height: 1.5;
 }
 
+a {
+    color: #ff0100;
+    padding-right: 50px;
+    padding: 8px 24px;
+    background-color: transparent;
+    border: 1px solid #ff0100;
+    border-radius: 5px ;
+    text-decoration: none;
+}
+
 /* Títulos */
 h1 {
   border-bottom: 4px solid #ff0100;
@@ -122,6 +132,10 @@ button {
 .btn-enviar {
   background-color: #ff0100;
   color: #ffffff;
+}
+
+.btn-voltar {
+  color: #ff0100;
 }
 
 .btn-enviar:hover {
