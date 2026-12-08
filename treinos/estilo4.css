@@ -196,3 +196,16 @@ footer span {
         flex-direction: column;
     }
 }
+
+button {
+  margin-bottom: 10px;
+  padding: 12px 24px;
+  border: 1px solid #ff0100;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #394553;
+  color: #ffffff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
