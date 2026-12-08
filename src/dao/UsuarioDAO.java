@@ -54,7 +54,6 @@ public class UsuarioDAO {
         try(PreparedStatement stmt = CONEXAO_DB.prepareStatement(sql)){
             stmt.setString(1, cpf);
             try(ResultSet rs = stmt.executeQuery()){
-                stmt.setString(1, cpf);
                 if(rs.next()){
                     return montarUsuario(rs);
                 }
@@ -67,7 +66,7 @@ public class UsuarioDAO {
 
     //Metodo para atualizar senha
     public boolean atualizarSenha(String Novasenha, String cpf){
-        String sql = "UPDATE usuarios SET senha = ? WHERE email = ?";
+        String sql = "UPDATE usuarios SET senha = ? WHERE cpf = ?";
         try(PreparedStatement stmt = CONEXAO_DB.prepareStatement(sql)){
             stmt.setString(1, Novasenha);
             stmt.setString(2, cpf);

@@ -33,6 +33,7 @@ public class Main {
         do {
             System.out.println("\nBEM VINDO A G.A.(Geração Ativa) FITNESS");
             System.out.println("1 - Login");
+            System.out.println("2 - Redefinir Senha");
             System.out.println("0 - Sair");
             escolha = sc.nextInt();
 
@@ -65,6 +66,20 @@ public class Main {
                             System.out.println("Tipo de usuário desconhecido.");
                     }
                     break;
+                case 2:
+                    System.out.println("Informe o cpf: ");
+                    String cpf = sc.next();
+                    System.out.println("Informe a Nova Senha: ");
+                    String novaSenha = sc.next();
+                    System.out.println("Repita a nova senha: ");
+                    String VerificacaoNovaSenha = sc.next();
+                    if(!novaSenha.equals(VerificacaoNovaSenha)){
+                        System.out.println("Senhas Diferentes ou cpf Inválido");
+                    }
+                    else{
+                        usuarioDAO.atualizarSenha(novaSenha, cpf);
+                        System.out.println("Senha redefinida com sucesso!");
+                    }
 
                 case 0:
                     System.out.println("Sessão encerrada");
@@ -271,6 +286,7 @@ public class Main {
                         System.out.println("Você ainda não possui treinos.");
                     }
                     break;
+                case 2:
                 case 0:
                     break;
                 default:
