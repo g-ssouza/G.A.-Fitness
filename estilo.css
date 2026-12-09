@@ -765,7 +765,7 @@ header {
     height: auto;
     min-height: 520px;
     padding: 50px 16px 40px;
-    background: #ff0100;
+    background-image: linear-gradient(to bottom, #ff0100, #ffffff);
   }
 
   .app-texto h2 {
